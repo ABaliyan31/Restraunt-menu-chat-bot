@@ -3,5 +3,6 @@ from typing import TypedDict, Optional, Annotated
 
 class GraphState(TypedDict):
     current_message: str
-    messages: Annotated[list, add_messages]  # 👈 very important
+    messages: Annotated[list, add_messages]
+    retrieved_chunks: Optional[str]
     summary: Optional[str]
