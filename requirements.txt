@@ -1,0 +1,15 @@
+fastapi
+uvicorn[standard]
+
+langgraph
+langchain==0.2.16
+langchain-openai
+langchain-community==0.2.16
+langchain-openai==0.1.23
+langchain-text-splitters==0.2.2
+
+qdrant-client==1.9.1
+
+pypdf
+sentence-transformers
+python-dotenv
